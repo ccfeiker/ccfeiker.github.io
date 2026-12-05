@@ -15,19 +15,19 @@ Results from my doctoral research on memory management have been deployed in HON
 
 ## Selected Publications
 
-- **[A²: Characterizing and Mitigating Imbalanced Reclaim in MGLRU via Active Aging at Production Scale]**  
+- **A²: Characterizing and Mitigating Imbalanced Reclaim in MGLRU via Active Aging at Production Scale**  
   **Fei Zeng**, Zicheng Wang, Ligeng Chen, Yinggang Guo, Hao Wu, Lu Liu, Tao Wang, Jun Xiao, Borui Li, and Feng Lyu.  
   *ACM SIGOPS Annual Technical Conference (ATC), 2026.*
 
-- **[Scaling LLMs via Collaboration: Efficient LLM Inference Across Resource-Constrained Devices]**  
+- **Scaling LLMs via Collaboration: Efficient LLM Inference Across Resource-Constrained Devices**  
   **Fei Zeng**, Feng Lyu, Hao Wu, Zhanxi Li, YanHao Dong, and Shucheng Li.  
   *IEEE Transactions on Mobile Computing (TMC), 2026.*
 
-- **[H2O: Heterogeneity-Aware Hierarchical Orchestration for Memory-Efficient On-Device LLM Inference]**  
+- **H2O: Heterogeneity-Aware Hierarchical Orchestration for Memory-Efficient On-Device LLM Inference**  
   **Fei Zeng**, Feng Lyu, Hao Wu, Zhanxi Li, Shucheng Li, and Fengyuan Xu.  
   *IEEE Transactions on Mobile Computing (TMC), vol. 25, no. 4, 2026.*
 
-- **[Accelerating Cold Starts of On-Device LLMs via Multi-Source Inference-Aware Parameter Loading]**  
+- **Accelerating Cold Starts of On-Device LLMs via Multi-Source Inference-Aware Parameter Loading**  
   Shucheng Li, Zhenfeng Wang, **Fei Zeng**, Zhanxi Li, Peng Yang, and Feng Lyu.  
   *IEEE International Conference on Distributed Computing Systems (ICDCS), 2026.*
 
