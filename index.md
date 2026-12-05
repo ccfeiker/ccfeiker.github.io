@@ -6,7 +6,6 @@ permalink: /
 
 **Ph.D. Student in Computer Science at Central South University**  
 Mobile Operating Systems · Linux Memory Management · On-Device LLM Inference  
-[GitHub](https://github.com/ccfeiker)
 
 ## About Me
 
