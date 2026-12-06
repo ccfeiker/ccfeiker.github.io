@@ -1,8 +1,3 @@
----
-layout: page
-title: Fei Zeng(曾翡)
-permalink: /
----
 
 **Ph.D. Student in Computer Science at Central South University**  
 Mobile Operating Systems · Linux Memory Management · On-Device LLM Inference  
